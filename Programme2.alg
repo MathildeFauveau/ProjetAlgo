@@ -1,10 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-<<<<<<< HEAD
-    <description courant="AFFICHER s" texte=""/>
-=======
-    <description courant="i PREND_LA_VALEUR 1" texte=""/>
->>>>>>> 30a8fc6542407aaaf23fd24f2ea3e7167616b8bc
+    <description courant="i PREND_LA_VALEUR i+1" texte=""/>
     <extension extnom="inactif"/>
     <fonction fctcode="" fctetat="inactif"/>
     <F2 F2defaut="" F2etat="inactif" F2lignes="" F2para=""/>
@@ -20,15 +16,13 @@
         <item algoitem="n PREND_LA_VALEUR 5" code="5#n#5#pasliste"/>
         <item algoitem="s PREND_LA_VALEUR 0" code="5#s#0#pasliste"/>
         <item algoitem="i PREND_LA_VALEUR 1" code="5#i#1#pasliste"/>
-<<<<<<< HEAD
         <item algoitem="TANT_QUE (i&lt;=n) FAIRE" code="15#i&lt;=n">
             <item algoitem="DEBUT_TANT_QUE" code="16#debuttantque"/>
             <item algoitem="s PREND_LA_VALEUR s+i" code="5#s#s+i#pasliste"/>
+            <item algoitem="i PREND_LA_VALEUR i+1" code="5#i#i+1#pasliste"/>
             <item algoitem="FIN_TANT_QUE" code="17#fintantque"/>
         </item>
         <item algoitem="AFFICHER s" code="3#s#1#pasliste"/>
-=======
->>>>>>> 30a8fc6542407aaaf23fd24f2ea3e7167616b8bc
     </item>
     <item algoitem="FIN_ALGORITHME" code="102#finalgo"/>
 </Algo>
