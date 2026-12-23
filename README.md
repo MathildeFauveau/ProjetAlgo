@@ -16,6 +16,10 @@ Programme 1 : objectif comparer deux nombres rentrés par l'utilisateur.
 
 Fonctionnalités réalisées : demander la saisie de deux nombres par l'utilisateur, comparaison entre les deux nombres saisis et renvoi du nombre le plus grand ou la valeur du nombre dans le cas où les 2 sont égaux.
 
+Programme 2 : objectif faire la somme de n entiers
+
+Fonctionnalités réalisées : demander la saisie de d'un par l'utilisateur, additionner les nombres de 1 à n et renvoyer la somme finale 
+
 ## Technologies utilisées
 
 -Algobox
