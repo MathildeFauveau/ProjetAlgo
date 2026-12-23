@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description courant="AFFICHER y" texte=""/>
+    <description courant="SI (x>y) ALORS" texte=""/>
     <extension extnom="inactif"/>
     <fonction fctcode="" fctetat="inactif"/>
     <F2 F2defaut="" F2etat="inactif" F2lignes="" F2para=""/>
@@ -12,7 +12,9 @@
         <item algoitem="y EST_DU_TYPE NOMBRE" code="1#NOMBRE#y"/>
     </item>
     <item algoitem="DEBUT_ALGORITHME" code="101#debutalgo">
+        <item algoitem="AFFICHER &quot;Entrez le premier nombre (x) :&quot;" code="4#Entrez le premier nombre (x) :#1"/>
         <item algoitem="LIRE x" code="2#x#pasliste"/>
+        <item algoitem="AFFICHER &quot;Entrez le second nombre (y) :&quot;" code="4#Entrez le second nombre (y) :#0"/>
         <item algoitem="LIRE y" code="2#y#pasliste"/>
         <item algoitem="SI (x>y) ALORS" code="6#x>y">
             <item algoitem="DEBUT_SI" code="7#debutsi"/>
