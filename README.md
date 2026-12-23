@@ -5,7 +5,9 @@ Ces exercices ont été réalisés lors de mon premier semestre à l'EPF lors de
 ## Objectifs du TP
 
 -Créer un projet Algobox
+
 -Utiliser les outils du logiciel
+
 -Compiler et exécuter un programme contenant des boucles
 
 ## Les exercices réalisés
