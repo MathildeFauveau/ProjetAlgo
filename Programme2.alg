@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description courant="AFFICHER s" texte=""/>
+    <description courant="LIRE n" texte=""/>
     <extension extnom="inactif"/>
     <fonction fctcode="" fctetat="inactif"/>
     <F2 F2defaut="" F2etat="inactif" F2lignes="" F2para=""/>
@@ -13,7 +13,8 @@
         <item algoitem="i EST_DU_TYPE NOMBRE" code="1#NOMBRE#i"/>
     </item>
     <item algoitem="DEBUT_ALGORITHME" code="101#debutalgo">
-        <item algoitem="n PREND_LA_VALEUR 5" code="5#n#5#pasliste"/>
+        <item algoitem="AFFICHER &quot;entrer un entier n :&quot;" code="4#entrer un entier n :#1"/>
+        <item algoitem="LIRE n" code="2#n#pasliste"/>
         <item algoitem="s PREND_LA_VALEUR 0" code="5#s#0#pasliste"/>
         <item algoitem="i PREND_LA_VALEUR 1" code="5#i#1#pasliste"/>
         <item algoitem="TANT_QUE (i&lt;=n) FAIRE" code="15#i&lt;=n">
