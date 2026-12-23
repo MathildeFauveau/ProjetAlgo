@@ -19,6 +19,7 @@ Fonctionnalités réalisées : demander la saisie de deux nombres par l'utilisat
 ## Technologies utilisées
 
 -Algobox
+
 -Git et GitHub
 
-# Mathilde FAUVEAU TD D-A
+## Mathilde FAUVEAU TD D-A
