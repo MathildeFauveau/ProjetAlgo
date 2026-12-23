@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description courant="SI (x>y) ALORS" texte=""/>
+    <description courant="//comparaison des deux nombres saisis" texte=""/>
     <extension extnom="inactif"/>
     <fonction fctcode="" fctetat="inactif"/>
     <F2 F2defaut="" F2etat="inactif" F2lignes="" F2para=""/>
@@ -16,6 +16,7 @@
         <item algoitem="LIRE x" code="2#x#pasliste"/>
         <item algoitem="AFFICHER &quot;Entrez le second nombre (y) :&quot;" code="4#Entrez le second nombre (y) :#0"/>
         <item algoitem="LIRE y" code="2#y#pasliste"/>
+        <item algoitem="//comparaison des deux nombres saisis" code="19#comparaison des deux nombres saisis"/>
         <item algoitem="SI (x>y) ALORS" code="6#x>y">
             <item algoitem="DEBUT_SI" code="7#debutsi"/>
             <item algoitem="AFFICHER x" code="3#x#1#pasliste"/>
